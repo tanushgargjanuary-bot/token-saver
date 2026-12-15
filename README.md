@@ -1,3 +1,9 @@
+> **What this is:** A Python toolkit for compact session logs, code skeleton snapshots, and prompt-context utilities.
+> **Who it's for:** Developers working with LLMs and coding agents who want smaller, structured context handoffs.
+> **Status:** Active — 2026-12-15
+
+---
+
 <p align="center">
   <img src="assets/banner.svg" alt="TokenSaver Hero Banner" width="100%" />
 </p>
